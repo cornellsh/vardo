@@ -12,9 +12,9 @@
     "build:firefox": "node scripts/firefox.mjs"
   },
   "devDependencies": {
-    "@types/chrome": "^0.3.7",
-    "jsdom": "^31.0.1",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "@types/chrome": "^0.3.10",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
